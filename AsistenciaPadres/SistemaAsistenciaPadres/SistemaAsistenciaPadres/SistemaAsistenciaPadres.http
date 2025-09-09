@@ -1,0 +1,6 @@
+@SistemaAsistenciaPadres_HostAddress = http://localhost:5126
+
+GET {{SistemaAsistenciaPadres_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
